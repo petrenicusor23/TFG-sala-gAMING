@@ -1,5 +1,7 @@
 # TFG – Diseño e implementación de la red LAN para una sala gaming orientada a eSports
 
+**Repositorio:** https://github.com/petrenicusor23/TFG-sala-gAMING
+
 **Alumno:** Petre Nicusor Marian  
 **Ciclo:** SMR / ONLINE  
 **Tutor:** Iker Iturbe  
@@ -24,7 +26,7 @@ La red se segmenta en tres zonas mediante VLANs:
 ## Estructura del repositorio
 
 ```
-tfg-sala-gaming-lan/
+TFG-sala-gAMING/
 │
 ├── simulacion/
 │   └── sala-gaming-esports.pkt     ← Archivo de simulación de Cisco Packet Tracer
